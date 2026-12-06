@@ -5,7 +5,6 @@
 Created by **Deepika B G (B.Tech)**  
 Target Users: **Old-Age People • Pregnant Women • Memory-Loss Patients**
 
-Curimedpharm (Cure + Medical + Pharmacy) is an integrated AI-powered healthcare platform that connects patients, doctors and family members through virtual consultations, physiotherapy, doorstep medicine delivery, smart medication reminders and centralized medical records. It enables remote family monitoring while ensuring timely medication, continuity of care and safer healthcare for elderly individuals, pregnant women and memory-loss patients.
 ---
 
 ## Problem Statement
