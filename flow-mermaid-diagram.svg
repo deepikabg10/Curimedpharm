@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2271.2684999999997 1088.341" width="2271.2684999999997" height="1088.341" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="Start" data-to="Role" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="951.1754999999999,76.9 951.1754999999999,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Role" data-to="MedCheck" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Patient Portal" points="913.75475,237.16224999999997 913.75475,286.58299999999997 424.76874999999995,286.58299999999997 424.76875,366.88300000000004" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MedCheck" data-to="Buzz" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Expired Batch" points="383.27258333333333,574.3638333333333 383.27258333333333,757.06 227.70000000000002,757.06 227.7,837.3599999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Buzz" data-to="Refill" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="227.7,874.2599999999999 227.70000000000002,910.2599999999999 382.82658333333336,910.2599999999999 382.82658333333336,924.4005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MedCheck" data-to="Chime" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Valid Batch" points="466.26491666666664,574.3638333333333 466.26491666666664,627.86 621.8375,627.86 621.8375,698.3005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Chime" data-to="LogDose" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="621.8375,735.2005 621.8375,783.2004999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LogDose" data-to="Refill" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Low Stock Detected" points="621.8375,820.1004999999999 621.8375,910.2599999999999 466.71091666666666,910.2599999999999 466.71091666666666,924.4005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Refill" data-to="Track" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="424.76875000000007,961.3004999999999 424.76875000000007,995.1599999999999 485.5084166666667,995.1599999999999 485.5084166666667,1009.3004999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Role" data-to="RemoteDash" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Remote Caretaker Abroad" points="951.1754999999999,274.58299999999997 951.1754999999999,535.9620000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RemoteDash" data-to="Track" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Dispatch Refill" points="896.0188333333333,572.8620000000001 896.0188333333333,676.441 866.275,676.441 866.275,995.1599999999999 650.4087499999999,995.1599999999999 650.4087499999999,1009.3004999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="RemoteDash" data-to="SyncHistory" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Upload Lab/Checkup Doc" points="1006.3321666666666,572.8620000000001 1006.3321666666666,608.1410000000001 1036.076,608.1410000000001 1036.076,698.3005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Role" data-to="Triage" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Doctor &amp; Emergency History" points="988.5962499999999,237.16224999999991 988.5962499999999,286.5830000000001 1681.0702499999998,286.5830000000001 1681.0702499999998,366.88300000000015" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Triage" data-to="Gate" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1681.0702499999998,403.78300000000013 1681.0702499999998,427.78300000000013 1393.1444999999999,427.78300000000013 1393.1444999999999,451.78300000000013" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Gate" data-to="LockNotice" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="No - Default Locked" points="1358.9348333333332,622.8313333333334 1358.9348333333332,693.041 1272.877,693.041 1272.877,783.2004999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LockNotice" data-to="Unlock" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Enter Hospital Name, Reg ID, Doctor &amp; Reason" points="1272.877,820.1004999999999 1272.877,914.5409999999999 1328.2313333333332,914.5409999999999 1328.2313333333332,924.4005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Gate" data-to="Unlock" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Yes - Active Hospital Session" points="1427.3541666666665,622.8313333333335 1427.3541666666665,846.241 1513.4119999999998,846.241 1513.4119999999998,914.5409999999999 1458.0576666666661,914.5409999999999 1458.0576666666661,924.4005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Unlock" data-to="Ledger" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1393.1444999999994,961.3004999999999 1393.1444999999994,1009.3004999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Triage" data-to="NewRx" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1681.0702499999998,403.78300000000013 1681.0702499999998,427.78300000000013 1936.5312499999995,427.78300000000013 1936.5312499999995,451.78300000000013" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="NewRx" data-to="Safety" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1936.5312499999995,488.6830000000001 1936.5312499999995,535.9620000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Safety" data-to="BlockRx" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="CRITICAL_BLOCK: Interaction / Overdosage / Pregnancy / Allergy / Expired" points="1899.1105833333331,723.0653333333335 1899.1105833333331,797.2070000000001 1780.5879999999997,797.2070000000001 1780.5879999999997,877.5070000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="Safety" data-to="ApproveRx" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="SAFE or CAUTION" points="1973.9519166666664,723.0653333333335 1973.9519166666664,797.2070000000001 2092.4745,797.2070000000001 2092.4745,877.5070000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="Role" data-to="MedCheck" data-label="Patient Portal">
+  <rect x="384.26874999999995" y="293.58299999999997" width="80.02000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="424.27874999999995" y="308.73299999999995" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Patient Portal</text>
+</g>
+<g class="edge-label" data-from="MedCheck" data-to="Buzz" data-label="Expired Batch">
+  <rect x="185.2" y="764.06" width="84.77200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="227.586" y="779.2099999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Expired Batch</text>
+</g>
+<g class="edge-label" data-from="MedCheck" data-to="Chime" data-label="Valid Batch">
+  <rect x="586.3375" y="634.86" width="70.516" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="621.5955" y="650.01" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Valid Batch</text>
+</g>
+<g class="edge-label" data-from="LogDose" data-to="Refill" data-label="Low Stock Detected">
+  <rect x="566.3375" y="872.9599999999999" width="110.31400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="621.4945" y="888.1099999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Low Stock Detected</text>
+</g>
+<g class="edge-label" data-from="Role" data-to="RemoteDash" data-label="Remote Caretaker Abroad">
+  <rect x="880.6754999999999" y="461.94100000000003" width="140.01400000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="950.6825" y="477.091" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Remote Caretaker Abroad</text>
+</g>
+<g class="edge-label" data-from="RemoteDash" data-to="Track" data-label="Dispatch Refill">
+  <rect x="824.275" y="957.8599999999999" width="83.58400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="866.067" y="973.0099999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Dispatch Refill</text>
+</g>
+<g class="edge-label" data-from="RemoteDash" data-to="SyncHistory" data-label="Upload Lab/Checkup Doc">
+  <rect x="966.576" y="615.1410000000001" width="138.23199999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1035.692" y="630.291" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Upload Lab/Checkup Doc</text>
+</g>
+<g class="edge-label" data-from="Role" data-to="Triage" data-label="Doctor &amp; Emergency History">
+  <rect x="1605.5702499999998" y="293.5830000000001" width="150.112" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1680.6262499999998" y="308.73300000000006" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Doctor &amp; Emergency History</text>
+</g>
+<g class="edge-label" data-from="Gate" data-to="LockNotice" data-label="No - Default Locked">
+  <rect x="1218.877" y="700.041" width="107.93800000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1272.846" y="715.191" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">No - Default Locked</text>
+</g>
+<g class="edge-label" data-from="LockNotice" data-to="Unlock" data-label="Enter Hospital Name, Reg ID, Doctor &amp; Reason">
+  <rect x="1158.377" y="853.241" width="228.52" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1272.637" y="868.391" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Enter Hospital Name, Reg ID, Doctor &amp; Reason</text>
+</g>
+<g class="edge-label" data-from="Gate" data-to="Unlock" data-label="Yes - Active Hospital Session">
+  <rect x="1436.4119999999998" y="853.241" width="153.67600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1513.2499999999998" y="868.391" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Yes - Active Hospital Session</text>
+</g>
+<g class="edge-label" data-from="Safety" data-to="BlockRx" data-label="CRITICAL_BLOCK: Interaction / Overdosage / Pregnancy / Allergy / Expired">
+  <rect x="1594.0879999999997" y="804.2070000000001" width="372.26799999999986" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1780.2219999999998" y="819.3570000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">CRITICAL_BLOCK: Interaction / Overdosage / Pregnancy / Allergy / Expired</text>
+</g>
+<g class="edge-label" data-from="Safety" data-to="ApproveRx" data-label="SAFE or CAUTION">
+  <rect x="2039.4744999999998" y="804.2070000000001" width="105.56199999999998" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2092.2554999999998" y="819.3570000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">SAFE or CAUTION</text>
+</g>
+<g class="node" data-id="Start" data-label="Open CURIMEDPHARM - Select Patient Profile" data-shape="stadium">
+  <rect x="796.8205" y="40" width="308.70999999999987" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="951.1754999999999" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Open CURIMEDPHARM - Select Patient Profile</text>
+</g>
+<g class="node" data-id="Role" data-label="Choose Portal" data-shape="diamond">
+  <polygon points="951.1754999999999,124.9 1026.0169999999998,199.7415 951.1754999999999,274.58299999999997 876.334,199.7415" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="951.1754999999999" y="199.7415" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Choose Portal</text>
+</g>
+<g class="node" data-id="MedCheck" data-label="Check Batch Expiry - isExpired" data-shape="diamond">
+  <polygon points="424.76875,366.88300000000004 549.25725,491.3715 424.76875,615.86 300.28025,491.3715" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="424.76875" y="491.3715" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Check Batch Expiry - isExpired</text>
+</g>
+<g class="node" data-id="Buzz" data-label="Trigger playExpiredBuzz + Speak Warning + Block Dose" data-shape="rectangle">
+  <rect x="40" y="837.3599999999999" width="375.4" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="227.7" y="855.81" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Trigger playExpiredBuzz + Speak Warning + Block Dose</text>
+</g>
+<g class="node" data-id="Refill" data-label="Order Fresh Doorstep Replacement" data-shape="rectangle">
+  <rect x="298.94225000000006" y="924.4005" width="251.65299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="424.76875000000007" y="942.8505" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Order Fresh Doorstep Replacement</text>
+</g>
+<g class="node" data-id="Chime" data-label="Trigger playDoseChime + Voice Readout" data-shape="rectangle">
+  <rect x="482.3025" y="698.3005" width="279.06999999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="621.8375" y="716.7505000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Trigger playDoseChime + Voice Readout</text>
+</g>
+<g class="node" data-id="LogDose" data-label="Mark Taken - Update remainingMg &amp; adherenceScore" data-shape="rectangle">
+  <rect x="443.40000000000003" y="783.2004999999999" width="356.87499999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="621.8375" y="801.6505" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Mark Taken - Update remainingMg &amp; adherenceScore</text>
+</g>
+<g class="node" data-id="Track" data-label="4-Step Doorstep Tracker: Confirmed -&gt; Packed -&gt; Out for Delivery -&gt; Delivered" data-shape="rectangle">
+  <rect x="320.60808333333347" y="1009.3004999999998" width="494.70099999999974" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="567.9585833333333" y="1027.7504999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">4-Step Doorstep Tracker: Confirmed -&gt; Packed -&gt; Out for Delivery -&gt; Delivered</text>
+</g>
+<g class="node" data-id="RemoteDash" data-label="View Adherence, Pending Doses &amp; Expired Alerts" data-shape="rectangle">
+  <rect x="785.7055" y="535.9620000000001" width="330.9399999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="951.1754999999999" y="554.4120000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">View Adherence, Pending Doses &amp; Expired Alerts</text>
+</g>
+<g class="node" data-id="SyncHistory" data-label="Append Report to Patient History &amp; localStorage" data-shape="rectangle">
+  <rect x="877.275" y="698.3005" width="317.60199999999986" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1036.076" y="716.7505000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Append Report to Patient History &amp; localStorage</text>
+</g>
+<g class="node" data-id="Triage" data-label="Immediate Emergency Brief: Blood Group, Allergies &amp; Active Chemicals" data-shape="rectangle">
+  <rect x="1457.0612499999997" y="366.88300000000015" width="448.0179999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1681.0702499999998" y="385.33300000000014" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Immediate Emergency Brief: Blood Group, Allergies &amp; Active Chemicals</text>
+</g>
+<g class="node" data-id="Gate" data-label="Verified Hospital Login?" data-shape="diamond">
+  <polygon points="1393.1444999999999,451.7830000000002 1495.7734999999998,554.4120000000001 1393.1444999999999,657.0410000000002 1290.5155,554.4120000000001" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1393.1444999999999" y="554.4120000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Verified Hospital Login?</text>
+</g>
+<g class="node" data-id="LockNotice" data-label="Old Medical History &amp; Reports Encrypted" data-shape="rectangle">
+  <rect x="1133.3419999999996" y="783.2004999999999" width="279.06999999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1272.8769999999995" y="801.6505" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Old Medical History &amp; Reports Encrypted</text>
+</g>
+<g class="node" data-id="Unlock" data-label="Unlock Ledger &amp; Record Entry in Hospital Access Audit Log" data-shape="rectangle">
+  <rect x="1198.4049999999997" y="924.4005" width="389.4789999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1393.1444999999997" y="942.8505" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Unlock Ledger &amp; Record Entry in Hospital Access Audit Log</text>
+</g>
+<g class="node" data-id="Ledger" data-label="View 9-Column Medication History Ledger &amp; Clinical Reports" data-shape="rectangle">
+  <rect x="1198.4049999999997" y="1009.3004999999998" width="389.47899999999987" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1393.1444999999997" y="1027.7504999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">View 9-Column Medication History Ledger &amp; Clinical Reports</text>
+</g>
+<g class="node" data-id="NewRx" data-label="Doctor Selects New Medication in Safety Engine" data-shape="rectangle">
+  <rect x="1777.3597499999996" y="451.78300000000013" width="318.3429999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1936.5312499999995" y="470.2330000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Doctor Selects New Medication in Safety Engine</text>
+</g>
+<g class="node" data-id="Safety" data-label="analyzePrescriptionSafety" data-shape="diamond">
+  <polygon points="1936.5312499999998,535.9620000000001 2048.7932499999997,648.224 1936.5312499999998,760.486 1824.2692499999998,648.224" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1936.5312499999998" y="648.224" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">analyzePrescriptionSafety</text>
+</g>
+<g class="node" data-id="BlockRx" data-label="Block Prescription &amp; Show Clinical Reason" data-shape="rectangle">
+  <rect x="1635.4955" y="877.5070000000001" width="290.18499999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1780.588" y="895.9570000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Block Prescription &amp; Show Clinical Reason</text>
+</g>
+<g class="node" data-id="ApproveRx" data-label="Add to Active Schedule &amp; History Ledger" data-shape="rectangle">
+  <rect x="1953.6805" y="877.5070000000001" width="277.58799999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2092.4745" y="895.9570000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Add to Active Schedule &amp; History Ledger</text>
+</g>
+</svg>
